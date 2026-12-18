@@ -63,8 +63,8 @@ drwxr-xr-x  design/    figma  photoshop  illustrator  ui/ux  branding
 ## `❯ git log --oneline -6 --all-repos`
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1](https://github.com/Suyash2527/Fog-Crash_Shiled/pull/1) in [Suyash2527/Fog-Crash_Shiled](https://github.com/Suyash2527/Fog-Crash_Shiled)
-2. ℹ️ Assigned PR [#1](https://github.com/Suyash2527/Fog-Crash_Shiled/pull/1) in [Suyash2527/Fog-Crash_Shiled](https://github.com/Suyash2527/Fog-Crash_Shiled)
+1. 💪 Opened PR [#5](https://github.com/Suyash2527/Fog-Crash_Shiled/pull/5) in [Suyash2527/Fog-Crash_Shiled](https://github.com/Suyash2527/Fog-Crash_Shiled)
+2. 🎉 Merged PR [#4](https://github.com/Suyash2527/Fog-Crash_Shiled/pull/4) in [Suyash2527/Fog-Crash_Shiled](https://github.com/Suyash2527/Fog-Crash_Shiled)
 <!--END_SECTION:activity-->
 
 ## `❯ snake --eat contributions`
