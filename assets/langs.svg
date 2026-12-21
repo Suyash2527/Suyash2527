@@ -17,15 +17,15 @@ text{font-family:'JetBrains Mono','Fira Code','SF Mono',Consolas,'Liberation Mon
 <text x="22" y="100" font-size="13" font-weight="normal" fill="#c9d1d9" text-anchor="start" xml:space="preserve" class="f" style="animation-delay:0.30s">TypeScript</text>
 <text x="348" y="100" font-size="12.5" font-weight="normal" fill="#8b949e" text-anchor="end" xml:space="preserve" class="f" style="animation-delay:0.30s">59.6%</text>
 <rect x="22" y="107" width="326" height="7" rx="3.5" fill="#21262d"/>
-<rect x="22" y="107" width="194.3" height="7" rx="3.5" fill="#3178c6" style="transform-origin:22px 0;transform:scaleX(0);animation:grow .9s ease-out 0.40s forwards"/>
+<rect x="22" y="107" width="194.2" height="7" rx="3.5" fill="#3178c6" style="transform-origin:22px 0;transform:scaleX(0);animation:grow .9s ease-out 0.40s forwards"/>
 <text x="22" y="131" font-size="13" font-weight="normal" fill="#c9d1d9" text-anchor="start" xml:space="preserve" class="f" style="animation-delay:0.40s">Python</text>
-<text x="348" y="131" font-size="12.5" font-weight="normal" fill="#8b949e" text-anchor="end" xml:space="preserve" class="f" style="animation-delay:0.40s">21.1%</text>
+<text x="348" y="131" font-size="12.5" font-weight="normal" fill="#8b949e" text-anchor="end" xml:space="preserve" class="f" style="animation-delay:0.40s">21.2%</text>
 <rect x="22" y="138" width="326" height="7" rx="3.5" fill="#21262d"/>
-<rect x="22" y="138" width="68.7" height="7" rx="3.5" fill="#3572A5" style="transform-origin:22px 0;transform:scaleX(0);animation:grow .9s ease-out 0.50s forwards"/>
+<rect x="22" y="138" width="69.0" height="7" rx="3.5" fill="#3572A5" style="transform-origin:22px 0;transform:scaleX(0);animation:grow .9s ease-out 0.50s forwards"/>
 <text x="22" y="162" font-size="13" font-weight="normal" fill="#c9d1d9" text-anchor="start" xml:space="preserve" class="f" style="animation-delay:0.50s">JavaScript</text>
 <text x="348" y="162" font-size="12.5" font-weight="normal" fill="#8b949e" text-anchor="end" xml:space="preserve" class="f" style="animation-delay:0.50s"> 7.4%</text>
 <rect x="22" y="169" width="326" height="7" rx="3.5" fill="#21262d"/>
-<rect x="22" y="169" width="24.2" height="7" rx="3.5" fill="#f1e05a" style="transform-origin:22px 0;transform:scaleX(0);animation:grow .9s ease-out 0.60s forwards"/>
+<rect x="22" y="169" width="24.1" height="7" rx="3.5" fill="#f1e05a" style="transform-origin:22px 0;transform:scaleX(0);animation:grow .9s ease-out 0.60s forwards"/>
 <text x="22" y="193" font-size="13" font-weight="normal" fill="#c9d1d9" text-anchor="start" xml:space="preserve" class="f" style="animation-delay:0.60s">HTML</text>
 <text x="348" y="193" font-size="12.5" font-weight="normal" fill="#8b949e" text-anchor="end" xml:space="preserve" class="f" style="animation-delay:0.60s"> 5.3%</text>
 <rect x="22" y="200" width="326" height="7" rx="3.5" fill="#21262d"/>
